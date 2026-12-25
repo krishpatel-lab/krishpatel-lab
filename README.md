@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Krish Patel! 👋
 
-<!--
-**krishpatel-lab/krishpatel-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BTech Student | Artificial Intelligence & Machine Learning
 
-Here are some ideas to get you started:
+I'm a BTech AIML student at **LNCT Group of Colleges, Bhopal**, interested in technology, programming, and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I'm strengthening my Python programming skills and exploring Data Science through practical learning and coding exercises.
+
+### 🛠️ Skills & Technologies
+
+- **Programming:** Python
+- **Database:** SQL
+- **Tools:** Git, GitHub
+- **Currently Learning:** NumPy, Data Science
+
+### 📚 Currently Working On
+
+- Learning Python libraries for Data Science.
+- Practising Data Structures and Algorithms.
+- Building Python projects.
+- Improving problem-solving skills through LeetCode.
+
+### 🎯 Career Interests
+
+- AI/ML Engineering
+- Software Development
+- Data Science
+- Data Analytics
+
+### 🔗 Connect With Me
+
+- **GitHub:** [@krishpatel-lab](https://github.com/krishpatel-lab)
+- **LeetCode:** [My LeetCode Profile](https://leetcode.com/u/yJaylxSukk/)
+
+---
+
+⭐ *Learning • Building • Practising • Improving*
